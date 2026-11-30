@@ -3,13 +3,22 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light dark">
   <title>Securo</title>
   <style>
-    body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; max-width: 640px; margin: 40px auto; padding: 0 20px; line-height: 1.6; color: #222; }
+    html { color-scheme: light dark; }
+    html, body { background: #f4f7f6; }
+    body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; max-width: 640px; margin: 40px auto; padding: 0 20px; line-height: 1.6; color: #1a1a1a; }
     h1 { font-size: 1.8rem; margin-bottom: 0.4rem; }
-    p { color: #444; }
+    p { color: #3d4745; }
     a { color: #0a5f5f; }
     ul { padding-left: 1.2rem; }
+    @media (prefers-color-scheme: dark) {
+      html, body { background: #121615; }
+      body { color: #e8eeed; }
+      p { color: #c5cecc; }
+      a { color: #7dcdc4; }
+    }
   </style>
 </head>
 <body>
